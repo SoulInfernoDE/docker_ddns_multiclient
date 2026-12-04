@@ -1,4 +1,18 @@
 # ddns_multiclient [![Docker Build Cloud](https://github.com/SoulInfernoDE/docker_ddns_multiclient/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/SoulInfernoDE/docker_ddns_multiclient/actions/workflows/build.yml)
+
+> [!IMPORTANT]
+> **This project is no longer maintained and the repository is archived (read-only).**
+> It has been superseded by **[Advanced DNS for Synology DSM](https://github.com/SoulInfernoDE/synology-advanced-dns)**,
+> the more modern way to keep your DNS records up to date: a package for DSM 7 instead of a Docker container,
+> IPv6 first, never an IPv4 address that nobody can reach (DS-Lite, CGNAT), and support for IONOS, Cloudflare,
+> Hetzner, deSEC, RFC 2136, DynDNS2, DuckDNS and the FRITZ!Box. Please use Advanced DNS instead.
+>
+> **Deutsch:** Dieses Projekt wird nicht mehr gepflegt, das Repository ist archiviert (nur noch lesbar).
+> Es wurde von **[Advanced DNS für Synology DSM](https://github.com/SoulInfernoDE/synology-advanced-dns/blob/main/README.de.md)**
+> abgelöst, der moderneren Variante, um DNS-Einträge aktuell zu halten: ein Paket für DSM 7 statt eines
+> Docker-Containers, IPv6 zuerst, nie eine IPv4-Adresse, die niemand erreicht (DS-Lite, CGNAT), und Unterstützung
+> für IONOS, Cloudflare, Hetzner, deSEC, RFC 2136, DynDNS2, DuckDNS und die FRITZ!Box. Bitte nutze stattdessen Advanced DNS.
+
 Use [DomainConnectDDNS-Python](https://github.com/Domain-Connect/DomainConnectDDNS-Python) in a docker container, which executes the update command every 15 minutes. I do not know which providers are supported by this tool. I use it for [IONOS](https://www.ionos.com).
 
 ## Usage
